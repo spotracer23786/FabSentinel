@@ -1,0 +1,10 @@
+{
+  "targets": {
+    "default": {
+      "stackArn": "arn:aws:cloudformation:us-east-1:597088018073:stack/AgentCore-FabSentinel-default/50639590-f592-11f1-b843-12fff690cd89",
+      "resources": {
+        "credentials": {}
+      }
+    }
+  }
+}
