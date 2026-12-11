@@ -37,3 +37,14 @@ This is a prototype using synthetic telemetry and illustrative thresholds. It ha
 
 ## Region
 AWS: us-east-1
+
+---
+
+## Project Documentation & Evidence
+
+- [Complete Project Evidence](EVIDENCE.md)
+- [Working Demonstration Screenshots](evidence/)
+- [Source Code](app/agent/)
+
+**Deployment:** AWS Bedrock AgentCore  
+**Region:** us-east-1
