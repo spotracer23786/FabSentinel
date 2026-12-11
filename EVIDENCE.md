@@ -82,3 +82,18 @@ https://github.com/spotracer23786/FabSentinel
 - [x] GitHub source code uploaded
 - [ ] Complete investigation report screenshot
 - [ ] Memory functionality independently verified
+
+FabSentinel/
+├── agentcore/
+├── app/
+├── evidence/
+│   ├── 01-agentcore-status.png
+│   ├── 02-gateway-ready.png
+│   ├── 03-gateway-details.png
+│   ├── 04-gateway-target.png
+│   ├── 05-gateway-configuration.png
+│   ├── 06-gateway-search-invocation.png
+│   ├── 07-telemetry-anomaly-detection.png
+│   └── 08-engineering-investigation-report.png
+├── README.md
+└── EVIDENCE.md
